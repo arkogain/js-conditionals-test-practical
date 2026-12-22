@@ -1,0 +1,30 @@
+{
+	"name": "js-conditionals-lab",
+	"version": "1.0.0",
+	"description": "JavaScript Conditionals Test Lab — Scenario-driven coding exercises covering if/else, switch, ternary, and logical operators.",
+	"main": "index.js",
+	"scripts": {
+		"test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
+		"test:watch": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --watchAll"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/arkogain/js-conditionals-test-practical.git"
+	},
+	"keywords": [
+		"js",
+		"conditionals",
+		"lab"
+	],
+	"author": "ARKO GAIN",
+	"license": "ISC",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/arkogain/js-conditionals-test-practical/issues"
+	},
+	"homepage": "https://github.com/arkogain/js-conditionals-test-practical#readme",
+	"devDependencies": {
+		"cross-env": "^10.1.0",
+		"jest": "^30.4.2"
+	}
+}
