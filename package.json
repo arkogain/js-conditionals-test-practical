@@ -12,12 +12,12 @@
 		"url": "git+https://github.com/arkogain/js-conditionals-test-practical.git"
 	},
 	"keywords": [
-		"js",
+		"JavaScript",
 		"conditionals",
 		"lab"
 	],
 	"author": "ARKO GAIN",
-	"license": "ISC",
+	"license": "MIT",
 	"type": "module",
 	"bugs": {
 		"url": "https://github.com/arkogain/js-conditionals-test-practical/issues"
